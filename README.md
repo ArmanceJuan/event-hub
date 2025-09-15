@@ -54,6 +54,7 @@ Ce projet utilise la spécification Conventional Commits pour maintenir un histo
 - **chore**: Changements aux outils de build ou dépendances
 - **wip**: Travail en cours
 - **style**: Changements qui n'affectent pas le sens du code (espaces, formatage, etc.)
+- **docs**: Documentation
 
 ### Règles
 
@@ -71,6 +72,7 @@ git commit -m "fix: resolve user data fetching issue"
 git commit -m "chore: add delete button for users table"
 git commit -m "wip: change tree view permission structure"
 git commit -m "style: change dark mode color scheme"
+git commit -m "docs: add contributing guidelines"
 ```
 
 ## 📝 Technologies
